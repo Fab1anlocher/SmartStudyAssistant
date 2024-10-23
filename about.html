@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Über Mich</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        .progress-container {
+            width: 100%;
+            background: #f3f3f3;
+            border-radius: 5px;
+            margin: 10px 0;
+            overflow: hidden;
+        }
+
+        .progress-bar {
+            height: 20px;
+            background: #4caf50;
+            width: 0;
+            transition: width 1s;
+        }
+
+        .skill {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .skill-label {
+            width: 200px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+                <li><a href="timeline.html">Timeline</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="intro">
+            <h1>Hallo, ich bin Fabian Locher! <span>👋</span></h1>
+            <h2>Kaufmann EFZ & zukünftiger IT-Profi</h2>
+            <p>Wirtschaftsinformatik-Student, Fantasy Football Champion, und passionierter Festivalgänger.</p>
+            <p>2026 schließe ich mein Studium ab und bin bereit, in der IT-Welt durchzustarten!</p>
+        </section>
+
+        <section class="skills">
+            <h2>Soft Skills</h2>
+            <div class="skill-grid">
+                <div class="skill-card">
+                    <h3>Zuverlässigkeit <span>💪</span></h3>
+                    <p>Ich halte Absprachen ein und arbeite strukturiert.</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Kundenorientierung <span>👥</span></h3>
+                    <p>Die Bedürfnisse der Kunden stehen für mich im Vordergrund.</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Kommunikationsstärke <span>📢</span></h3>
+                    <p>Klare und effektive Kommunikation, immer am Punkt.</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Teamfähigkeit <span>🤝</span></h3>
+                    <p>Ich arbeite gerne im Team und unterstütze andere.</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Flexibilität <span>🔄</span></h3>
+                    <p>Schnelle Anpassung an neue Situationen und Herausforderungen.</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Selbstständigkeit <span>🏆</span></h3>
+                    <p>Ich arbeite eigenständig und erledige Aufgaben effizient.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="hard-skills">
+            <h2>Hard Skills</h2>
+            <div class="skill">
+                <div class="skill-label">MS Office:</div>
+                <div class="progress-container">
+                    <div class="progress-bar" style="width: 90%;"></div>
+                </div>
+            </div>
+            <div class="skill">
+                <div class="skill-label">SAP:</div>
+                <div class="progress-container">
+                    <div class="progress-bar" style="width: 70%;"></div>
+                </div>
+            </div>
+            <div class="skill">
+                <div class="skill-label">Python:</div>
+                <div class="progress-container">
+                    <div class="progress-bar" style="width: 50%;"></div>
+                </div>
+            </div>
+            <div class="skill">
+                <div class="skill-label">SQL:</div>
+                <div class="progress-container">
+                    <div class="progress-bar" style="width: 40%;"></div>
+                </div>
+            </div>
+            <div class="skill">
+                <div class="skill-label">R:</div>
+                <div class="progress-container">
+                    <div class="progress-bar" style="width: 30%;"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="languages">
+            <h2>Sprachen</h2>
+            <div class="skill">
+                <div class="skill-label">Deutsch:</div>
+                <div class="progress-container">
+                    <div class="progress-bar" style="width: 100%;"></div>
+                </div>
+            </div>
+            <div class="skill">
+                <div class="skill-label">Englisch:</div>
+                <div class="progress-container">
+                    <div class="progress-bar" style="width: 75%;"></div>
+                </div>
+            </div>
+            <div class="skill">
+                <div class="skill-label">Französisch:</div>
+                <div class="progress-container">
+                    <div class="progress-bar" style="width: 60%;"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="hobbies">
+            <h2>Hobbys</h2>
+            <p>In meiner Freizeit reise ich gerne – bisheriger Favorit: Japan! 🎌 Ich bin auch großer Sportfan, schaue alles von Fußball (FC Bayern) bis NFL und Schweizer Nationalsportarten wie Schwingen. 🏈</p>
+            <p>Fantasy Football ist meine Leidenschaft, und ich bin fest davon überzeugt, dass ich dieses Jahr den Berner Kickbase-Titel holen werde. 🏆 Auch Gaming und Musikfestivals wie das Gurtenfestival gehören zu meinem Leben. 🎮🎶</p>
+
+            <div class="hobby-images">
+                <figure>
+                    <img src="images/travel.jpg" alt="Bild von Japan">
+                    <figcaption>Japan - Mein bisheriges Highlight.</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/sports.jpg" alt="Schweiz-England Fußballspiel">
+                    <figcaption>EM 2024: Trotz der Niederlage gegen England ein einmaliges Erlebnis.</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/fantasy-football.jpg" alt="Fantasy Football Team">
+                    <figcaption>Mein aktuelles Fantasy-Team – dieses Jahr hol ich den Titel!</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/music.jpg" alt="Musikfestival">
+                    <figcaption>Gurtenfestival: Jährliches Ritual mit der besten Musik und Freunden.</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2024 Fabian Locher</p>
+    </footer>
+</body>
+
+</html>

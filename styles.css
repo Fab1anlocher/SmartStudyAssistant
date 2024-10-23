@@ -1,0 +1,324 @@
+/* Basisstyles */
+body {
+    font-family: 'Raleway', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5; /* Hintergrundfarbe */
+    color: #333; /* Schriftfarbe */
+    line-height: 1.6; /* Zeilenhöhe */
+}
+
+/* Kopfzeile */
+header {
+    background-color: #333; /* Hintergrundfarbe des Headers */
+    padding: 1rem; /* Padding für den Header */
+}
+
+/* Navigation */
+nav ul {
+    list-style: none; /* Keine Aufzählungszeichen */
+    display: flex; /* Flexbox für die Navigation */
+    justify-content: center; /* Zentrierung der Navigation */
+    padding: 0; /* Kein Padding */
+}
+
+nav ul li {
+    margin: 0 15px; /* Abstand zwischen den Listenelementen */
+}
+
+nav ul li a {
+    color: white; /* Linkfarbe */
+    text-decoration: none; /* Unterstreichung entfernen */
+    font-weight: bold; /* Fettschrift für Links */
+    transition: color 0.3s; /* Übergangseffekt für Hover */
+}
+
+nav ul li a:hover {
+    color: #f4d03f; /* Hover-Farbe */
+}
+
+/* Intro Styles */
+.intro {
+    text-align: center; /* Zentrierung des Textes */
+    padding: 50px; /* Padding für den Intro-Bereich */
+    background-color: #333; /* Hintergrundfarbe */
+    color: white; /* Schriftfarbe */
+}
+
+.intro h1 span {
+    animation: wave 2s infinite; /* Animation für den Text */
+}
+
+@keyframes wave {
+    0%, 100% {
+        transform: rotate(0deg); /* Anfang und Ende der Animation */
+    }
+    50% {
+        transform: rotate(20deg); /* Mitte der Animation */
+    }
+}
+
+/* Skills Styles */
+.skills, .hard-skills, .languages {
+    padding: 50px; /* Padding für Skills-Bereich */
+    background-color: #fff; /* Hintergrundfarbe */
+}
+
+.skills h2, .hard-skills h2, .languages h2 {
+    text-align: center; /* Zentrierung der Überschriften */
+    margin-bottom: 30px; /* Abstand nach unten */
+}
+
+.skill-grid {
+    display: grid; /* Grid für die Skills */
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Responsive Grid */
+    gap: 20px; /* Abstand zwischen den Grid-Elementen */
+}
+
+.skill-card {
+    background-color: #f4d03f; /* Hintergrundfarbe der Skill-Karten */
+    padding: 20px; /* Padding für die Karten */
+    border-radius: 10px; /* Abgerundete Ecken */
+    text-align: center; /* Zentrierung des Textes */
+    transition: transform 0.3s; /* Übergangseffekt für Hover */
+}
+
+.skill-card:hover {
+    transform: scale(1.05); /* Vergrößerung bei Hover */
+}
+
+.hard-skills ul, .languages ul {
+    list-style: none; /* Keine Aufzählungszeichen */
+    padding: 0; /* Kein Padding */
+    max-width: 600px; /* Maximale Breite */
+    margin: 0 auto; /* Zentrierung */
+}
+
+.hard-skills ul li, .languages ul li {
+    background-color: #f4f4f4; /* Hintergrundfarbe der Listenelemente */
+    padding: 15px; /* Padding für die Listenelemente */
+    margin-bottom: 10px; /* Abstand nach unten */
+    border-radius: 5px; /* Abgerundete Ecken */
+    font-weight: bold; /* Fettschrift */
+}
+
+/* Hobbies Styles */
+.hobbies {
+    background-color: #333; /* Hintergrundfarbe */
+    color: white; /* Schriftfarbe */
+    text-align: center; /* Zentrierung des Textes */
+    padding: 50px; /* Padding für den Hobbies-Bereich */
+}
+
+.hobby-images {
+    display: flex; /* Flexbox für die Hobby-Bilder */
+    justify-content: center; /* Zentrierung */
+    gap: 20px; /* Abstand zwischen den Bildern */
+    flex-wrap: wrap; /* Umbruch bei zu vielen Bildern */
+    margin-top: 20px; /* Abstand nach oben */
+}
+
+.hobby-images figure {
+    flex: 1 1 250px; /* Flexbox-Elemente */
+    max-width: 300px; /* Maximale Breite */
+}
+
+.hobby-images img {
+    width: 100%; /* Bildbreite */
+    border-radius: 10px; /* Abgerundete Ecken */
+    transition: transform 0.3s; /* Übergangseffekt für Hover */
+}
+
+.hobby-images img:hover {
+    transform: scale(1.05); /* Vergrößerung bei Hover */
+}
+
+.hobby-images figcaption {
+    margin-top: 10px; /* Abstand nach oben */
+    color: #f4d03f; /* Schriftfarbe */
+    font-style: italic; /* Kursivschrift */
+}
+
+/* Countdown Styles                               */
+.countdown {
+    text-align: center; /* Zentrierung des Textes */
+    margin: 20px 0; /* Abstand oben und unten */
+    padding: 20px; /* Padding für den Countdown */
+    background-color: #f9f9f9; /* Heller Hintergrund */
+    border-radius: 10px; /* Abgerundete Ecken */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); /* Schatteneffekt */
+}
+
+.countdown h2 {
+    font-size: 24px; /* Schriftgröße */
+    margin-bottom: 10px; /* Abstand nach unten */
+}
+
+.countdown-timer {
+    font-size: 20px; /* Schriftgröße */
+    font-weight: bold; /* Fettschrift */
+    color: #333; /* Schriftfarbe */
+}
+
+/* Footer Styles */
+footer {
+    text-align: center; /* Zentrierung des Textes */
+    padding: 20px; /* Padding für den Footer */
+    background-color: #333; /* Hintergrundfarbe */
+    color: white; /* Schriftfarbe */
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0; /* Anfangsopacity */
+    }
+    to {
+        opacity: 1; /* Endopacity */
+    }
+}
+
+/* Erfahrung und Ausbildung */
+.experience-section,
+.education-section {
+    background: #fff; /* Hintergrundfarbe */
+    border-radius: 8px; /* Abgerundete Ecken */
+    margin: 20px auto; /* Abstand oben und unten */
+    padding: 20px; /* Padding für den Abschnitt */
+    max-width: 800px; /* Maximale Breite */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); /* Schatteneffekt */
+    animation: fadeIn 0.5s ease-in-out; /* Fade-In-Effekt */
+}
+
+.job, .education {
+    margin-bottom: 20px; /* Abstand nach unten */
+}
+
+.job h3, .education h3 {
+    margin: 0; /* Kein Abstand */
+    font-size: 1.5em; /* Schriftgröße */
+}
+
+.job p, .education p {
+    margin: 5px 0; /* Abstand oben und unten */
+}
+
+
+
+/* Timeline Styles */
+.timeline {
+    padding: 50px 0;
+    background-color: #f5f5f5;
+}
+
+.timeline h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+.timeline-container {
+    position: relative;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.timeline-item {
+    position: relative;
+    margin: 20px 0;
+    padding-left: 30px; /* Abstand zur Linie */
+}
+
+.timeline-content {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    position: relative;
+    z-index: 1; /* Damit es über der Linie bleibt */
+}
+
+.arrow {
+    position: absolute;
+    left: 10px; /* Positionierung der Pfeile */
+    top: 20px; /* Vertikale Position der Pfeile */
+    width: 20px;
+    height: 20px;
+    border-right: 2px solid #007bff;
+    border-bottom: 2px solid #007bff;
+    transform: rotate(45deg);
+    z-index: 0; /* Pfeil hinter den Inhalten */
+}
+
+/* Stil für die Kreise */
+.circle {
+    position: absolute;
+    background: #f4d03f;
+    border-radius: 50%;
+    width: 20px;
+ 
+/* Timeline Styles */
+.timeline {
+    padding: 50px 0;
+    background-color: #f5f5f5;
+}
+
+.timeline h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+.timeline-container {
+    position: relative;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.timeline-item {
+    position: relative;
+    margin: 20px 0;
+    padding-left: 30px; /* Abstand zur Linie */
+}
+
+.timeline-content {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    position: relative;
+    z-index: 1; /* Damit es über der Linie bleibt */
+}
+
+.arrow {
+    position: absolute;
+    left: 10px; /* Positionierung der Pfeile */
+    top: 20px; /* Vertikale Position der Pfeile */
+    width: 20px;
+    height: 20px;
+    border-right: 2px solid #007bff;
+    border-bottom: 2px solid #007bff;
+    transform: rotate(45deg);
+    z-index: 0; /* Pfeil hinter den Inhalten */
+}
+
+/* Countdown Styles */
+.countdown {
+    text-align: center; /* Zentrierung des Textes */
+    margin: 20px 0; /* Abstand oben und unten */
+    padding: 20px; /* Padding für den Countdown */
+    background-color: #f9f9f9; /* Heller Hintergrund */
+    border-radius: 10px; /* Abgerundete Ecken */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); /* Schatteneffekt */
+}
+
+.countdown h2 {
+    font-size: 24px; /* Schriftgröße */
+    margin-bottom: 10px; /* Abstand nach unten */
+}
+
+.countdown-timer {
+    font-size: 20px; /* Schriftgröße */
+    font-weight: bold; /* Fettschrift */
+    color: #333; /* Schriftfarbe */
+}
