@@ -129,15 +129,6 @@ ModuleNotFoundError: No module named 'streamlit'
 
 ---
 
-## � Dokumentation
-
-- **[Installation für Lehrer/Admins](docs/INSTALLATION_LEHRER.md)** - Detaillierte Setup-Anleitung
-- **[Schnellstart-Guide](docs/SCHNELLSTART.md)** - Quick Start für Nutzer  
-- **[Changelog](docs/CHANGELOG.md)** - Versionshistorie & Updates
-
----
-
-## 📚 Dokumentation
 
 - **[Changelog](docs/CHANGELOG.md)** - Versionshistorie
 
